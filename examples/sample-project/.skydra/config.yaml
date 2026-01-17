@@ -1,0 +1,8 @@
+name: my-fullstack-app
+frontend:
+  path: ./frontend
+  platform: vercel
+backend:
+  path: ./backend
+  platform: aws
+  port: "8080"
